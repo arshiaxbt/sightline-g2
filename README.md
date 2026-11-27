@@ -2,6 +2,8 @@
 
 ![Sightline G2 Hero Banner](docs/assets/cover-banner-1600x900.png)
 
+> **Live Zero-Install Studio (Direct CORS)**: **https://arshiaxbt.github.io/sightline-g2/**  
+> **EvenHub Sideload Package (`.ehpk`)**: [`releases/sightline-g2.ehpk`](releases/sightline-g2.ehpk) (`113 KB`)  
 > **Hackathon**: Heads Up: Even Realities Hackathon (`DoraHacks #2477`)  
 > **Package ID**: `com.sightline.g2` · **Version**: `2.0.0` · **License**: `MIT`  
 > **Official Stack**: `@evenrealities/even_hub_sdk@0.0.16` · `@evenrealities/pretext@0.1.4` · `@evenrealities/evenhub-cli@0.2.0` · Verified on `@evenrealities/evenhub-simulator@0.9.5`  
