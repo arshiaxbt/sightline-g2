@@ -1,0 +1,32 @@
+{
+  "package_id": "com.sightline.g2",
+  "edition": "202601",
+  "name": "Sightline G2",
+  "version": "2.0.0",
+  "min_app_version": "2.2.10",
+  "min_sdk_version": "0.0.16",
+  "tagline": "Heads-Up Market & Telegram HUD for Even G2",
+  "description": "Autonomous heads-up market intelligence, read-only Hyperliquid wallet liquidation watch, Polymarket 24h CLOB odds, and guardrailed Telegram execution HUD for Even Realities G2.",
+  "author": "Sightline Studio",
+  "entrypoint": "index.html",
+  "supported_languages": ["en"],
+  "permissions": [
+    {
+      "name": "g2-microphone",
+      "desc": "Captures short spoken replies and guardrailed market or alert intents from the G2 temple microphone."
+    },
+    {
+      "name": "network",
+      "desc": "Connects directly or via proxy to Polymarket Gamma/CLOB, Hyperliquid Info/L2, Telegram, and optional Whisper STT.",
+      "whitelist": [
+        "https://gamma-api.polymarket.com",
+        "https://clob.polymarket.com",
+        "https://api.hyperliquid-testnet.xyz",
+        "https://api.hyperliquid.xyz",
+        "https://api.telegram.org",
+        "https://api.groq.com",
+        "https://api.openai.com"
+      ]
+    }
+  ]
+}
